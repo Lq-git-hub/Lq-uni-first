@@ -11,7 +11,7 @@ const { safeAreaInsets } = uni.getSystemInfoSync()
 const buyerMessage = ref('')
 // 配送时间
 const deliveryList = ref([
-  { type: 1, text: '时间不限 (周一至周日)' },
+  { type: 1, text: '时间不限 (吴佳佳专属)' },
   { type: 2, text: '工作日送 (周一至周五)' },
   { type: 3, text: '周末配送 (周六至周日)' },
 ])
